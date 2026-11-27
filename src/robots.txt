@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://afnanshahriar.vercel.app/sitemap.xml

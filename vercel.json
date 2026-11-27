@@ -1,0 +1,7 @@
+{
+  "outputDirectory": "src",
+  "rewrites": [
+    { "source": "/", "destination": "/html/index.html" },
+    { "source": "/([a-z-]+)\\.html", "destination": "/html/$1.html" }
+  ]
+}
