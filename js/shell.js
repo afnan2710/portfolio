@@ -7,7 +7,7 @@
   window.cvIcon = tile('cv');
 
   body.insertAdjacentHTML('beforeend', `<div id="lock" hidden><time></time><p></p><img class="avatar" src="assets/profile.jpg" alt="" onerror="this.hidden=true"><h1>Afnan Shahriar</h1><p>Software Developer | CSE Graduate</p><button></button></div>
-<dialog id="cc" aria-label="Quick settings"><button data-cc="theme">Light / dark</button><button data-cc="wall">Change wallpaper</button><button data-cc="full">Full screen</button><button data-cc="lock">Lock screen</button></dialog>
+<dialog id="cc" aria-label="Quick settings"><button data-cc="theme">light / dark</button><button data-cc="wall">Change wallpaper</button><button data-cc="full">Full screen</button><button data-cc="lock">Lock screen</button></dialog>
 <button id="home" aria-label="Go to home screen"></button>`);
   q('header>span').id = 'app';
   q('#theme').insertAdjacentHTML('beforebegin', '<button id="status" aria-label="Quick settings"><svg viewBox="0 0 24 24"><path d="M2 9q10-9 20 0M6 13q6-5 12 0M11 18h2"/></svg><span id="bat"></span> ⚙</button>');

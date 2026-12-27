@@ -1071,3 +1071,4 @@ dialog::backdrop {
         translate: none
     }
 }
+#icons a{display:block;text-align:center;text-decoration:none;color:inherit;font-size:12px;padding:2px;border:1px solid transparent;border-radius:8px}#icons a:hover{border-color:var(--a)}

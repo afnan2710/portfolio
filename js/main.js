@@ -74,7 +74,7 @@ function terminal(w) {
 const vh = () => document.documentElement.style.setProperty('--vh', (window.visualViewport?.height || innerHeight) + 'px');
 window.visualViewport?.addEventListener('resize', vh); vh();
 
-$('#icons').innerHTML = Object.keys(APPS).filter(k => !PROJECTS[k] && k != 'welcome').map(k => `<button data-open="${k}">${icon(k)}${APPS[k][0]}</button>`).join('') + `<button data-cv><span class="ic" aria-hidden="true">${window.cvIcon}</span>CV / Resume</button>`;
+$('#icons').innerHTML = Object.keys(APPS).filter(k => !PROJECTS[k] && k != 'welcome').map(k => `<button data-open="${k}">${icon(k)}${APPS[k][0]}</button>`).join('') + `<a href="${CV}" target="_blank" rel="noopener"><span class="ic" aria-hidden="true">${window.cvIcon}</span>CV / Resume</a>`;
 
 function search() {
   const q = $('#find').value.toLowerCase();
@@ -86,7 +86,6 @@ desk.oncontextmenu = e => { if (e.target == desk) { e.preventDefault(); $('#menu
 document.addEventListener('click', e => {
   const o = e.target.closest('[data-open]');
   if (o) { $('#launch').close(); openApp(o.dataset.open) }
-  if (e.target.closest('[data-cv]')) window.open(CV, '_blank', 'noopener');
   if (e.target.closest('[data-more]')) $('#more').showModal();
   if (e.target.matches('dialog') || e.target.closest('.x')) e.target.closest('dialog').close();
 });
